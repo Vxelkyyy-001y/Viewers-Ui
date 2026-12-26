@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   build-windows:
+    name: Build Windows Application
     runs-on: windows-latest
 
     steps:
@@ -21,17 +22,22 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
+          cache: npm
 
       - name: Install Dependencies
         run: npm install --no-audit --no-fund
 
-      - name: Build Windows EXE
-        run: npm run dist:win
+      - name: Build React Application
+        run: npm run build
 
-      - name: Upload EXE
+      - name: Build Windows EXE
+        run: npx electron-builder --win nsis portable --x64 --publish never
+
+      - name: Upload Windows EXE
         uses: actions/upload-artifact@v4
         with:
           name: Vxelz-UI-Viewer-Windows-EXE
-          path: release/*.exe
+          path: |
+            release/*.exe
           if-no-files-found: error
           retention-days: 30
