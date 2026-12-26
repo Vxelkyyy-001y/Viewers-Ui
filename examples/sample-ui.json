@@ -1,0 +1,90 @@
+{
+  "namespace": "sample_vxelz",
+  "sample_screen": {
+    "type": "panel",
+    "size": ["100%", "100%"],
+    "color": [0.035, 0.04, 0.065, 0.96],
+    "controls": [
+      {
+        "title_label": {
+          "type": "label",
+          "text": "VXELZ UI VIEWER",
+          "size": [420, 40],
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "offset": [0, 95],
+          "font_size": "large",
+          "font_style": "bold",
+          "text_alignment": "center",
+          "color": "#d8d0ff"
+        }
+      },
+      {
+        "subtitle_label": {
+          "type": "label",
+          "text": "Minecraft Bedrock JSON UI preview",
+          "size": [500, 28],
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "offset": [0, 140],
+          "font_size": 16,
+          "text_alignment": "center",
+          "color": [0.72, 0.72, 0.82]
+        }
+      },
+      {
+        "card_panel": {
+          "type": "panel",
+          "size": [460, 205],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "offset": [0, 25],
+          "color": [0.11, 0.10, 0.17, 0.96],
+          "controls": [
+            {
+              "card_title": {
+                "type": "label",
+                "text": "PARKOUR PROGRESS",
+                "size": [390, 28],
+                "offset": [24, 20],
+                "font_size": 18,
+                "font_style": "bold",
+                "color": "#ffffff"
+              }
+            },
+            {
+              "level_text": {
+                "type": "label",
+                "text": "LEVEL 18 / 100",
+                "size": [390, 28],
+                "offset": [24, 60],
+                "font_size": 14,
+                "color": "#b7a9ff"
+              }
+            },
+            {
+              "progress": {
+                "type": "progress_bar",
+                "size": [390, 18],
+                "offset": [24, 110],
+                "color": "#363144",
+                "progress": 0.18,
+                "progress_color": "#8e78ff"
+              }
+            },
+            {
+              "hint": {
+                "type": "label",
+                "text": "Sample static UI layout",
+                "size": [390, 22],
+                "offset": [24, 150],
+                "font_size": 12,
+                "color": "#9e9aaa"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
